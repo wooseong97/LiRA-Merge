@@ -3,11 +3,11 @@
 
 **AAAI 2027**
 
-Wooseong Jeong<sup>*</sup> · Yujeong Chae<sup>*</sup> · Kuk-Jin Yoon<sup>†</sup>
+Wooseong Jeong<sup>&#42;</sup> · Yujeong Chae<sup>&#42;</sup> · Kuk-Jin Yoon<sup>†</sup>
 
 KAIST
 
-<sup>*</sup>Equal contribution &emsp; <sup>†</sup>Corresponding author
+<sup>&#42;</sup>Equal contribution &emsp; <sup>†</sup>Corresponding author
 
 <img src="https://img.shields.io/badge/AAAI-2027-blue" alt="AAAI 2027"> <img src="https://img.shields.io/badge/arXiv-coming_soon-b31b1b" alt="arXiv coming soon">
 </div>
